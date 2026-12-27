@@ -1,6 +1,6 @@
 ### Mohamed Makhlouf (`Mhdomer`)
 
-CS student (UTM) focused on cloud infrastructure, detection engineering, and AI security. Daily driver: CachyOS Linux on Niri Wayland.
+CS student (UTM) focused on cloud infrastructure, detection engineering, and AI security.
 
 #### Security Layers I Work Across
 - **AI / LLM Security:** LLM vulnerability scanning, guardrail enforcement, and tool-call circuit breakers (`NVIDIA/garak`, NeMo Guardrails, Amazon Bedrock, [`aegis-2b`](https://github.com/Mhdomer/aegis-2b)).
@@ -10,7 +10,6 @@ CS student (UTM) focused on cloud infrastructure, detection engineering, and AI 
 
 #### Upstream Open Source
 - **Active Targets:** `NVIDIA/garak` (LLM red teaming) and `prowler-cloud/prowler` (cloud security posture), plus detection rules in `crowdsecurity/hub` and `projectdiscovery/nuclei-templates`, and Wayland plugins in `noctalia-dev/community-plugins`.
-- **Workflow:** Reproduce bugs locally in containers or isolated Python venvs, write failing tests first, keep diffs minimal, and verify against real schemas or targets before opening a PR.
 
 #### Links
 - Portfolio: [mhdomar.pages.dev](https://mhdomar.pages.dev)
